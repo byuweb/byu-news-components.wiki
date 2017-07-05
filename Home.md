@@ -1,1 +1,1 @@
-Welcome to the byu-news-component wiki!
+Welcome to the BYU News Component wiki!
