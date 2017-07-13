@@ -16,7 +16,10 @@ web-team@byu.edu
 
 **Description:** By passing in the appropriate options, filter the stories to get the one's you need.
 
+**Example:** https://news-components.byu.edu/api/Stories?categories=2996&departments=all&tags=all
+
 **Parameters**
+***Order and capitalization do matter***
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
