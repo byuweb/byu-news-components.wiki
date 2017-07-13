@@ -19,7 +19,8 @@ web-team@byu.edu
 **Example:** https://news-components.byu.edu/api/Stories?categories=2996&departments=all&tags=all
 
 **Parameters**
-***Order and capitalization do matter***
+
+_Order and capitalization do matter_
 
 | Name | Located in | Description | Required | Schema |
 | ---- | ---------- | ----------- | -------- | ---- |
