@@ -26,8 +26,8 @@ _Order and capitalization do matter_
 | ---- | ---------- | ----------- | -------- | ---- |
 | categories | query | A list of the category ID's, separated by a '+' (e.g. 2975+2996+2997). Specify "all" to include all categories. | Yes | string |
 | tags | query | A list of the tag ID's, separated by a '+' (e.g. 37+99+354). Specify "all" to include all tags. | Yes | string |
-| updated[min] | query | The starting date of the time period (in the format yyyy-mm-dd). | No | date |
-| updated[max] | query | The ending date of the time period (in the format yyyy-mm-dd). | No | date |
+| published[min] | query | The starting date of the time period (in the format yyyy-mm-dd). | No | date |
+| published[max] | query | The ending date of the time period (in the format yyyy-mm-dd). | No | date |
 
 **Responses**
 
