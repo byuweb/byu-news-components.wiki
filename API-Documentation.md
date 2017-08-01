@@ -5,7 +5,7 @@ This is an API to get stories from the BYU News site.
 **Version:** 1.0.0
 
 **Contact information:**  
-web-team@byu.edu  
+web2@byu.edu  
 
 **License:** [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
 
@@ -16,7 +16,7 @@ web-team@byu.edu
 
 **Description:** By passing in the appropriate options, filter the stories to get the one's you need.
 
-**Example:** https://news-components.byu.edu/api/Stories?categories=2996&tags=all
+**Example:** https://news.byu.edu/api/Stories.json?categories=2996&tags=all&published[min]=2017-04-01&published[max]=2017-07-24
 
 **Parameters**
 
@@ -28,13 +28,6 @@ _Order and capitalization do matter_
 | tags | query | A list of the tag ID's, separated by a '+' (e.g. 37+99+354). Specify "all" to include all tags. | Yes | string |
 | published[min] | query | The starting date of the time period (in the format yyyy-mm-dd). | No | date |
 | published[max] | query | The ending date of the time period (in the format yyyy-mm-dd). | No | date |
-
-**Responses**
-
-| Code | Description | Schema |
-| ---- | ----------- | ------ |
-| 200 | search results matching criteria | [ [Stories](#stories) ] |
-| 400 | bad input parameter |
 
 ### /Story
 ---
